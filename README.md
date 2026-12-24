@@ -2,8 +2,8 @@
 
 > A Streamlit web app that uses Google Gemini as a virtual art-conservation assistant, helping museums, students and communities plan the restoration of damaged artworks.
 
-**Live app:** [PASTE YOUR STREAMLIT CLOUD LINK HERE]
-**Author:** [Your full name] | **Candidate registration no.:** [number] | **CRS:** Artificial Intelligence | **Course:** Generative AI | **School:** Udgam School for Children
+**Live app:** https://idai103-2013146--manya-mehta-iv3q4fmjbxomtlirr8tt45.streamlit.app/
+**Author:** Manya Dhwaneet Mehta| **Candidate registration no.:** 100670| **CRS:** Artificial Intelligence | **Course:** Generative AI | **School:** Udgam School for Children
 
 ---
 
